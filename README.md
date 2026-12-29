@@ -4,6 +4,9 @@ A retro-style browser-based survival game built with p5.js where you navigate a 
 
 ![Game Screenshot](https://via.placeholder.com/600x400/1a1a1a/00ff00?text=AlienWar+Survival+Game)
 
+
+![AlienWar Architecture](docs/architecture.svg)
+
 ## 🎯 Gameplay
 
 **Objective**: Survive as long as possible by avoiding alien invaders in a dynamic grid environment.
@@ -214,4 +217,4 @@ If you encounter any issues or have questions:
 
 **Enjoy the game and may the odds be ever in your favor!** 🚀👾
 
-*Built with ❤️ using p5.js* 
+*Built with ❤️ using p5.js*
