@@ -4,29 +4,7 @@ A retro-style browser-based survival game built with p5.js where you navigate a 
 
 ![Game Screenshot](https://via.placeholder.com/600x400/1a1a1a/00ff00?text=AlienWar+Survival+Game)
 
-![AlienWar Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (HTML)"]
-        UI["index.html"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["maxAliens"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Redis"]
-        Audit["[AUDIT] No automated test suite detected"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of 🎮 AlienWar Survival Game](docs/screenshot.jpg)
 
 ## 🎯 Gameplay
 
